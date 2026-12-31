@@ -127,3 +127,4 @@ npm run audit:security
 1. **Webhook-assisted refresh**: Subscribe to Figma file webhooks (on supported plans) to queue targeted folder refreshes immediately after edits/moves instead of waiting for daily sync.
 2. **Slack / email token expiry digest**: Send automated reminders to admins 14, 7, and 1 day before a PAT expires.
 3. **Full-text note search & filters**: Add Postgres `tsvector` search across note bodies, editor types (`Design`/`FigJam`/`Slides`), and last-modified date ranges.
+# Folio-Board
